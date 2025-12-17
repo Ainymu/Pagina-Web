@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GamePulse | Catálogo de Juegos</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">GAME<span>PULSE</span></div>
+            <div class="nav-actions">
+                <ul class="nav-links">
+                    <li><a href="#lanzamientos">Lanzamientos</a></li>
+                    <li><a href="#populares">Populares</a></li>
+                    <li><a href="#catalogo">Catálogo</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <div class="promo-bar">
+        <span>🎮 PRÓXIMO LANZAMIENTO: <strong>GTA VI</strong> - 2025 🎮</span>
+    </div>
+
+    <!-- SECCIÓN DE LANZAMIENTOS -->
+    <section id="lanzamientos" class="section-container">
+        <div class="container">
+            <h2 class="section-title">🚀 Próximos Lanzamientos</h2>
+            <div class="section-grid" id="launches-container"></div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE POPULARES -->
+    <section id="populares" class="section-container alt">
+        <div class="container">
+            <h2 class="section-title">⭐ Más Populares</h2>
+            <div class="section-grid" id="popular-container"></div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE CATÁLOGO -->
+    <section id="catalogo" class="section-container">
+        <div class="container">
+            <h2 class="section-title">📚 Catálogo Completo</h2>
+            
+            <!-- Filtro mejorado -->
+            <div class="filter-section">
+                <div class="filter-header">
+                    <label for="category-filter">Filtrar por categoría:</label>
+                    <select id="category-filter" aria-label="Filtrar juegos por categoría">
+                        <option value="">Todas las categorías</option>
+                    </select>
+                    <button id="clear-filter" class="btn-clear">Limpiar filtro</button>
+                </div>
+                <div class="filter-tags" id="filter-tags"></div>
+            </div>
+
+            <div class="games-info">
+                <p id="games-count">Mostrando <strong>0</strong> juegos</p>
+            </div>
+
+            <div class="section-grid" id="games-container"></div>
+        </div>
+    </section>
+
+    <footer id="contacto">
+        <div class="footer-content">
+            <p>&copy; 2025 GamePulse | El rincón de los gamers</p>
+            <p>Diseño y desarrollo con ❤️</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>
+
+        // Función lógica de filtrado múltiple
+        function applyMultiFilter() {
+            const checkboxes = document.querySelectorAll('#filterMenu input[type="checkbox"]:checked');
+            const selectedRoles = Array.from(checkboxes).map(cb => cb.value);
+            const cards = document.querySelectorAll('.game-card');
+
+            cards.forEach(card => {
+                const cardRoles = card.getAttribute('data-role').split(' ');
+                
+                // Si no hay nada seleccionado, mostrar todos
+                if (selectedRoles.length === 0) {
+                    card.style.display = 'flex';
+                    return;
+                }
+
+                // Verificar si el juego tiene AL MENOS UNO de los roles seleccionados
+                const hasMatch = selectedRoles.some(role => cardRoles.includes(role));
+                
+                card.style.display = hasMatch ? 'flex' : 'none';
+            });
+
+            // Cerrar menú tras aplicar
+            toggleFilterMenu();
+        }
+    </script>
+
+</body>
+</html>

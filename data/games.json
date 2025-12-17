@@ -1,0 +1,167 @@
+[
+  {
+    "id": "gta-vi",
+    "title": "GTA VI",
+    "description": "La próxima generación de Grand Theft Auto. Vuelve a Vice City con nuevas historias y personajes.",
+    "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&q=80&w=800",
+    "duration": "⏱️ 100h+",
+    "categories": ["accion", "aventura", "multijugador"],
+    "isLaunch": true,
+    "isPopular": false,
+    "launchDate": "2025-09-14"
+  },
+  {
+    "id": "dragon-age-veilguard",
+    "title": "Dragon Age: The Veilguard",
+    "description": "La próxima entrega de Dragon Age. Un nuevo mundo oscuro te espera.",
+    "image": "https://images.unsplash.com/photo-1655823158021-987823f03b0c?auto=format&fit=crop&q=80&w=800",
+    "duration": "⏱️ 60h - 120h",
+    "categories": ["rpg", "aventura", "fantasia"],
+    "isLaunch": true,
+    "isPopular": false,
+    "launchDate": "2025-10-31"
+  },
+  {
+    "id": "star-wars-outlaws",
+    "title": "Star Wars Outlaws",
+    "description": "Vive la vida como un fuera de la ley en el universo Star Wars.",
+    "image": "https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&q=80&w=800",
+    "duration": "⏱️ 30h - 50h",
+    "categories": ["accion", "aventura", "scifi"],
+    "isLaunch": true,
+    "isPopular": false,
+    "launchDate": "2025-08-30"
+  },
+  {
+    "id": "elden-ring",
+    "title": "Elden Ring",
+    "description": "Álzate, Sinluz, y déjate guiar por la gracia para convertirte en el señor de las Tierras Entre medias.",
+    "image": "https://images.unsplash.com/photo-1655823158021-987823f03b0c?auto=format&fit=crop&q=80&w=800",
+    "duration": "⏱️ 60h - 120h",
+    "categories": ["rpg", "aventura", "accion"],
+    "isLaunch": false,
+    "isPopular": true,
+    "rating": 9.5
+  },
+  {
+    "id": "valorant",
+    "title": "Valorant",
+    "description": "Shooter táctico 5v5 basado en personajes donde la puntería precisa y las habilidades lo son todo.",
+    "image": "https://images.unsplash.com/photo-1624138784614-87fd1b6528f8?auto=format&fit=crop&q=80&w=800",
+    "duration": "⏱️ Infinito",
+    "categories": ["shooter", "multijugador", "accion"],
+    "isLaunch": false,
+    "isPopular": true,
+    "rating": 8.8
+  },
+  {
+    "id": "witcher3",
+    "title": "The Witcher 3: Wild Hunt",
+    "description": "Conviértete en Geralt de Rivia y busca a la niña de la profecía en un mundo abierto masivo.",
+    "image": "https://images.unsplash.com/photo-1618193139062-ca25011467f2?auto=format&fit=crop&q=80&w=800",
+    "duration": "⏱️ 50h - 150h",
+    "categories": ["rpg", "aventura", "accion"],
+    "isLaunch": false,
+    "isPopular": true,
+    "rating": 9.3
+  },
+  {
+    "id": "cyber-legend",
+    "title": "Cyber Legend",
+    "description": "Un futuro distópico lleno de acción y neones. Explora ciudades futuristas y combate enemigos cibernéticos.",
+    "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&q=80&w=500",
+    "duration": "⏱️ 25h",
+    "categories": ["accion", "futurista", "indie"],
+    "isLaunch": false,
+    "isPopular": false,
+    "rating": 7.8
+  },
+  {
+    "id": "pixel-quest",
+    "title": "Pixel Quest",
+    "description": "Aventura retro en un mundo de 16 bits. Resuelve puzzles y derrota jefes en este clásico moderno.",
+    "image": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&q=80&w=500",
+    "duration": "⏱️ 40h",
+    "categories": ["indie", "retro", "aventura"],
+    "isLaunch": false,
+    "isPopular": false,
+    "rating": 8.2
+  },
+  {
+    "id": "shadow-realm",
+    "title": "Shadow Realm",
+    "description": "Terror psicológico en una mansión abandonada. Cada rincón esconde un secreto oscuro.",
+    "image": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&q=80&w=500",
+    "duration": "⏱️ 12h",
+    "categories": ["terror", "suspense", "aventura"],
+    "isLaunch": false,
+    "isPopular": false,
+    "rating": 8.5
+  },
+  {
+    "id": "star-frontier",
+    "title": "Star Frontier",
+    "description": "Exploración espacial infinita y comercio intergaláctico. Descubre nuevos mundos y civilizaciones.",
+    "image": "https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&q=80&w=500",
+    "duration": "⏱️ 100h+",
+    "categories": ["exploracion", "estrategia", "scifi"],
+    "isLaunch": false,
+    "isPopular": false,
+    "rating": 8.9
+  },
+  {
+    "id": "velocity-drift",
+    "title": "Velocity Drift",
+    "description": "Carreras callejeras con gráficos realistas. Personaliza tu vehículo y compite en circuitos épicos.",
+    "image": "https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&q=80&w=500",
+    "duration": "⏱️ 30h",
+    "categories": ["carreras", "simulacion", "multijugador"],
+    "isLaunch": false,
+    "isPopular": true,
+    "rating": 8.4
+  },
+  {
+    "id": "magic-blade",
+    "title": "Magic Blade",
+    "description": "Combate fantástico con espadas y hechizos. Conviértete en el guerrero legendario.",
+    "image": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&q=80&w=500",
+    "duration": "⏱️ 50h",
+    "categories": ["fantasia", "rpg", "combate"],
+    "isLaunch": false,
+    "isPopular": false,
+    "rating": 8.1
+  },
+  {
+    "id": "rogue-runner",
+    "title": "Rogue Runner",
+    "description": "Corredor futurista con niveles generados proceduralmente. Cada partida es única.",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&q=80&w=800",
+    "duration": "⏱️ 8h",
+    "categories": ["accion", "indie", "arcade"],
+    "isLaunch": false,
+    "isPopular": false,
+    "rating": 7.9
+  },
+  {
+    "id": "arena-neon",
+    "title": "Arena Neon",
+    "description": "Peleas rápidas en arenas iluminadas por neón. Domina técnicas y derrota a tus rivales.",
+    "image": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&q=80&w=800",
+    "duration": "⏱️ 20h",
+    "categories": ["accion", "multijugador", "futurista"],
+    "isLaunch": false,
+    "isPopular": false,
+    "rating": 8.3
+  },
+  {
+    "id": "mystic-grove",
+    "title": "Mystic Grove",
+    "description": "Aventura narrativa en bosques mágicos con puzzles desafiantes y secretos ocultos.",
+    "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&q=80&w=800",
+    "duration": "⏱️ 15h",
+    "categories": ["aventura", "narrativa", "fantasia"],
+    "isLaunch": false,
+    "isPopular": false,
+    "rating": 8.6
+  }
+]
