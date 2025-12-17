@@ -1,9 +1,8 @@
 [
   {
-    "id": "gta-vi",
+    "id": "gtavi",
     "title": "GTA VI",
     "description": "La próxima generación de Grand Theft Auto. Vuelve a Vice City con nuevas historias y personajes.",
-    "image": "https://images.rockstargames.com/news/uploads/gta-6-artwork.jpg",
     "duration": "⏱️ 100h+",
     "categories": ["accion", "aventura", "multijugador"],
     "isLaunch": true,
@@ -16,10 +15,9 @@
     "features": ["Mundo abierto masivo", "Multijugador online", "Misiones dinámicas", "Vehículos realistas"]
   },
   {
-    "id": "dragon-age-veilguard",
+    "id": "dragonage",
     "title": "Dragon Age: The Veilguard",
     "description": "La próxima entrega de Dragon Age. Un nuevo mundo oscuro te espera.",
-    "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5xqf.jpg",
     "duration": "⏱️ 60h - 120h",
     "categories": ["rpg", "aventura", "fantasia"],
     "isLaunch": true,
@@ -32,10 +30,9 @@
     "features": ["Narrativa profunda", "Combate táctico", "Compañeros únicos", "Decisiones que importan"]
   },
   {
-    "id": "star-wars-outlaws",
+    "id": "starwarsoutlaws",
     "title": "Star Wars Outlaws",
     "description": "Vive la vida como un fuera de la ley en el universo Star Wars.",
-    "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5yqp.jpg",
     "duration": "⏱️ 30h - 50h",
     "categories": ["accion", "aventura", "scifi"],
     "isLaunch": true,
@@ -48,7 +45,7 @@
     "features": ["Exploración espacial", "Sigilo y acción", "Personajes icónicos", "Entorno de Star Wars auténtico"]
   },
   {
-    "id": "elden-ring",
+    "id": "eldenring",
     "title": "Elden Ring",
     "description": "Álzate, Sinluz, y déjate guiar por la gracia para convertirte en el señor de las Tierras Entre medias.",
     "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2mca.jpg",

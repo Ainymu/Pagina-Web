@@ -40,11 +40,15 @@ document.addEventListener('DOMContentLoaded', async () => {
 
         const ratingHtml = game.rating ? `<div class="rating">⭐ ${game.rating}/10</div>` : '';
         const launchDateHtml = game.launchDate ? `<div class="launch-date">📅 ${formatDate(game.launchDate)}</div>` : '';
+        
+        // Construir ruta de imagen automáticamente basada en el ID
+        const imageUrl = `images/${game.id}.jpg`;
+        const imageHtml = `<img src="${imageUrl}" alt="${game.title}" loading="lazy" onerror="this.parentElement.innerHTML='<div class=&quot;image-placeholder&quot;><span>📷</span><p>Añade imagen aquí</p></div>'">`;
 
         return `
             <div class="game-card" data-categories="${game.categories.join(',')}" data-game-id="${game.id}">
                 <div class="card-image-container">
-                    <img src="${game.image}" alt="${game.title}" loading="lazy">
+                    ${imageHtml}
                 </div>
                 <div class="card-content">
                     <div class="categories">${categoryBadges}</div>
@@ -166,8 +170,16 @@ function openGameModal(gameId) {
     
     if (!game) return;
 
-    // Rellenar modal con datos
-    document.getElementById('modalImage').src = game.image;
+    // Rellenar imagen - construir ruta automáticamente
+    const modalImage = document.getElementById('modalImage');
+    const imageUrl = `images/${game.id}.jpg`;
+    modalImage.src = imageUrl;
+    modalImage.onerror = function() {
+        this.style.display = 'none';
+        this.parentElement.innerHTML = '<div class="image-placeholder"><span>📷</span><p>Añade imagen aquí</p></div>';
+    };
+    modalImage.style.display = 'block';
+
     document.getElementById('modalTitle').textContent = game.title;
     document.getElementById('modalDuration').textContent = game.duration;
     document.getElementById('modalDeveloper').textContent = game.developer || 'No especificado';
