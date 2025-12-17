@@ -1,5 +1,10 @@
 document.addEventListener('DOMContentLoaded', async () => {
     const DATA_URL = './data/games.json';
+    
+    // Limpiar TODO el caché obsoleto
+    localStorage.clear();
+    sessionStorage.clear();
+    
     const launchesContainer = document.getElementById('launches-container');
     const popularContainer = document.getElementById('popular-container');
     const gamesContainer = document.getElementById('games-container');
