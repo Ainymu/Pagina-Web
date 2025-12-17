@@ -93,7 +93,7 @@
     "features": ["Narrativa de clase mundial", "Mundo abierto vasto", "Personajes memorables", "Sistema de elecciones morales"]
   },
   {
-    "id": "cyber-legend",
+    "id": "cyberlegend",
     "title": "Cyber Legend",
     "description": "Un futuro distópico lleno de acción y neones. Explora ciudades futuristas y combate enemigos cibernéticos.",
     "image": "https://images.unsplash.com/photo-1538481143235-c8f1a9a48f0f?auto=format&fit=crop&q=80&w=800",
@@ -109,7 +109,7 @@
     "features": ["Acción rápida", "Hackeo de sistemas", "Mundo futurista", "Soundtrack electrónico"]
   },
   {
-    "id": "pixel-quest",
+    "id": "pixelquest",
     "title": "Pixel Quest",
     "description": "Aventura retro en un mundo de 16 bits. Resuelve puzzles y derrota jefes en este clásico moderno.",
     "image": "https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&q=80&w=800",
@@ -125,7 +125,7 @@
     "features": ["Gráficos retro", "Puzzles desafiantes", "Jefes creativos", "Mundo explorable"]
   },
   {
-    "id": "shadow-realm",
+    "id": "shadowrealm",
     "title": "Shadow Realm",
     "description": "Terror psicológico en una mansión abandonada. Cada rincón esconde un secreto oscuro.",
     "image": "https://images.unsplash.com/photo-1518806118471-f28b20a1ae38?auto=format&fit=crop&q=80&w=800",
@@ -141,7 +141,7 @@
     "features": ["Atmósfera terrorífica", "Puzzles oscuros", "Enemigos invisibles", "Narrativa de misterio"]
   },
   {
-    "id": "star-frontier",
+    "id": "starfrontier",
     "title": "Star Frontier",
     "description": "Exploración espacial infinita y comercio intergaláctico. Descubre nuevos mundos y civilizaciones.",
     "image": "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&q=80&w=800",
@@ -157,7 +157,7 @@
     "features": ["Exploración procedural", "Combate espacial táctico", "Comercio intergaláctico", "Diplomacia cósmica"]
   },
   {
-    "id": "velocity-drift",
+    "id": "velocitydrift",
     "title": "Velocity Drift",
     "description": "Carreras callejeras con gráficos realistas. Personaliza tu vehículo y compite en circuitos épicos.",
     "image": "https://images.unsplash.com/photo-1511379938547-c1f69b13d835?auto=format&fit=crop&q=80&w=800",
@@ -173,7 +173,7 @@
     "features": ["Física realista", "Personalización extrema", "Carreras multijugador", "Circuitos variados"]
   },
   {
-    "id": "magic-blade",
+    "id": "magicblade",
     "title": "Magic Blade",
     "description": "Combate fantástico con espadas y hechizos. Conviértete en el guerrero legendario.",
     "image": "https://images.unsplash.com/photo-1538481143235-c8f1a9a48f0f?auto=format&fit=crop&q=80&w=800",
@@ -189,7 +189,7 @@
     "features": ["Sistema de magia profundo", "Espadas legendarias", "Dragones épicos", "Bosses memorables"]
   },
   {
-    "id": "rogue-runner",
+    "id": "roguerunner",
     "title": "Rogue Runner",
     "description": "Corredor futurista con niveles generados proceduralmente. Cada partida es única.",
     "image": "https://images.unsplash.com/photo-1538481143235-c8f1a9a48f0f?auto=format&fit=crop&q=80&w=800",
@@ -205,7 +205,7 @@
     "features": ["Generación procedural", "Poder-ups variados", "Leaderboards globales", "Arcade puro"]
   },
   {
-    "id": "arena-neon",
+    "id": "arenaneon",
     "title": "Arena Neon",
     "description": "Peleas rápidas en arenas iluminadas por neón. Domina técnicas y derrota a tus rivales.",
     "image": "https://images.unsplash.com/photo-1538481143235-c8f1a9a48f0f?auto=format&fit=crop&q=80&w=800",
@@ -221,7 +221,7 @@
     "features": ["Combate 1vs1", "Personajes únicos", "Arenas neon dinámicas", "Torneo online"]
   },
   {
-    "id": "mystic-grove",
+    "id": "mysticgrove",
     "title": "Mystic Grove",
     "description": "Aventura narrativa en bosques mágicos con puzzles desafiantes y secretos ocultos.",
     "image": "https://images.unsplash.com/photo-1489599849228-ed4dc6900dda?auto=format&fit=crop&q=80&w=800",
