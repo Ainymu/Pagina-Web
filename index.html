@@ -116,32 +116,3 @@
 
 </body>
 </html>
-
-        // Función lógica de filtrado múltiple
-        function applyMultiFilter() {
-            const checkboxes = document.querySelectorAll('#filterMenu input[type="checkbox"]:checked');
-            const selectedRoles = Array.from(checkboxes).map(cb => cb.value);
-            const cards = document.querySelectorAll('.game-card');
-
-            cards.forEach(card => {
-                const cardRoles = card.getAttribute('data-role').split(' ');
-                
-                // Si no hay nada seleccionado, mostrar todos
-                if (selectedRoles.length === 0) {
-                    card.style.display = 'flex';
-                    return;
-                }
-
-                // Verificar si el juego tiene AL MENOS UNO de los roles seleccionados
-                const hasMatch = selectedRoles.some(role => cardRoles.includes(role));
-                
-                card.style.display = hasMatch ? 'flex' : 'none';
-            });
-
-            // Cerrar menú tras aplicar
-            toggleFilterMenu();
-        }
-    </script>
-
-</body>
-</html>
