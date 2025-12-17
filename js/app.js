@@ -17,6 +17,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             const response = await fetch(DATA_URL);
             if (!response.ok) throw new Error('Error al cargar datos');
             games = await response.json();
+            console.log('Games cargados:', games.length, games.map(g => g.id));
             localStorage.setItem('games_cache', JSON.stringify(games));
             return true;
         } catch (error) {
@@ -43,7 +44,8 @@ document.addEventListener('DOMContentLoaded', async () => {
         
         // Construir ruta de imagen automáticamente basada en el ID
         const imageUrl = `images/${game.id}.jpg?v=${Date.now()}`;
-        const imageHtml = `<img src="${imageUrl}" alt="${game.title}" loading="lazy" onerror="this.parentElement.innerHTML='<div class=&quot;image-placeholder&quot;><span>📷</span><p>Añade imagen aquí</p></div>'">`;
+        console.log(`Cargando imagen: ${imageUrl}`);
+        const imageHtml = `<img src="${imageUrl}" alt="${game.title}" loading="lazy" onerror="console.log('Error cargando: ${game.id}.jpg'); this.parentElement.innerHTML='<div class=&quot;image-placeholder&quot;><span>📷</span><p>Añade imagen aquí</p></div>'">`;
 
         return `
             <div class="game-card" data-categories="${game.categories.join(',')}" data-game-id="${game.id}">
@@ -148,6 +150,10 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     // Inicializar
     (async () => {
+        // Limpiar cache antiguo
+        localStorage.removeItem('games_cache');
+        localStorage.removeItem('last_filter');
+        
         if (await loadGames()) {
             populateFilterSelect();
             renderLaunches();

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test de Imágenes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: #0a0a0c;
+            color: #fff;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            border: 2px solid #9d4edd;
+            padding: 10px;
+            text-align: center;
+        }
+        img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Test de Imágenes</h1>
+    <div class="grid" id="images"></div>
+
+    <script>
+        const games = [
+            "gtavi", "dragonage", "starwarsoutlaws", "eldenring", "valorant",
+            "witcher3", "cyberlegend", "pixelquest", "shadowrealm", "starfrontier",
+            "velocitydrift", "magicblade", "roguerunner", "arenaneon", "mysticgrove"
+        ];
+
+        const container = document.getElementById('images');
+        games.forEach(id => {
+            const imageUrl = `images/${id}.jpg`;
+            const card = document.createElement('div');
+            card.className = 'card';
+            card.innerHTML = `
+                <img src="${imageUrl}" alt="${id}" onerror="this.style.border='2px solid red'">
+                <p>${id}.jpg</p>
+            `;
+            container.appendChild(card);
+        });
+    </script>
+</body>
+</html>
