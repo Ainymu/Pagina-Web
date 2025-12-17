@@ -6,6 +6,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     const categorySelect = document.getElementById('category-filter');
     const clearFilterBtn = document.getElementById('clear-filter');
     const gamesCount = document.getElementById('games-count');
+    const gameModal = document.getElementById('gameModal');
+    const closeBtn = document.querySelector('.close');
 
     let games = [];
 
@@ -40,7 +42,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         const launchDateHtml = game.launchDate ? `<div class="launch-date">📅 ${formatDate(game.launchDate)}</div>` : '';
 
         return `
-            <div class="game-card" data-categories="${game.categories.join(',')}">
+            <div class="game-card" data-categories="${game.categories.join(',')}" data-game-id="${game.id}">
                 <div class="card-image-container">
                     <img src="${game.image}" alt="${game.title}" loading="lazy">
                 </div>
@@ -51,7 +53,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                     <span class="duration">${game.duration}</span>
                     <h3>${game.title}</h3>
                     <p>${game.description}</p>
-                    <button class="btn-card">Explorar</button>
+                    <button class="btn-card" onclick="openGameModal('${game.id}')">Explorar</button>
                 </div>
             </div>
         `;
@@ -155,3 +157,81 @@ document.addEventListener('DOMContentLoaded', async () => {
         }
     })();
 });
+
+// Función global para abrir modal
+function openGameModal(gameId) {
+    const gameModal = document.getElementById('gameModal');
+    const games = JSON.parse(localStorage.getItem('games_cache') || '[]');
+    const game = games.find(g => g.id === gameId);
+    
+    if (!game) return;
+
+    // Rellenar modal con datos
+    document.getElementById('modalImage').src = game.image;
+    document.getElementById('modalTitle').textContent = game.title;
+    document.getElementById('modalDuration').textContent = game.duration;
+    document.getElementById('modalDeveloper').textContent = game.developer || 'No especificado';
+    document.getElementById('modalPublisher').textContent = game.publisher || 'No especificado';
+    document.getElementById('modalPlatforms').textContent = (game.platforms || []).join(', ') || 'No especificado';
+    document.getElementById('modalDetailedInfo').textContent = game.detailedInfo || game.description;
+    
+    if (game.rating) {
+        document.getElementById('modalRating').textContent = `⭐ ${game.rating}/10`;
+        document.getElementById('modalRating').style.display = 'inline-block';
+    } else {
+        document.getElementById('modalRating').style.display = 'none';
+    }
+
+    // Rellenar características
+    const featuresList = document.getElementById('modalFeaturesList');
+    featuresList.innerHTML = '';
+    if (game.features) {
+        game.features.forEach(feature => {
+            const li = document.createElement('li');
+            li.textContent = feature;
+            featuresList.appendChild(li);
+        });
+    }
+
+    // Rellenar categorías
+    const categoriesList = document.getElementById('modalCategoriesList');
+    categoriesList.innerHTML = '';
+    if (game.categories) {
+        game.categories.forEach(cat => {
+            const span = document.createElement('span');
+            span.className = 'modal-category-badge';
+            span.textContent = formatCategoryGlobal(cat);
+            categoriesList.appendChild(span);
+        });
+    }
+
+    // Mostrar modal
+    gameModal.style.display = 'block';
+}
+
+// Cerrar modal
+document.addEventListener('DOMContentLoaded', () => {
+    const gameModal = document.getElementById('gameModal');
+    const closeBtn = document.querySelector('.close');
+    
+    if (closeBtn) {
+        closeBtn.onclick = () => {
+            gameModal.style.display = 'none';
+        };
+    }
+
+    // Cerrar modal al hacer clic fuera
+    window.onclick = (event) => {
+        if (event.target === gameModal) {
+            gameModal.style.display = 'none';
+        }
+    };
+});
+
+// Función auxiliar para formatear categorías (global)
+function formatCategoryGlobal(category) {
+    return category
+        .split('-')
+        .map(word => word.charAt(0).toUpperCase() + word.slice(1))
+        .join(' ');
+}
