@@ -42,7 +42,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         const launchDateHtml = game.launchDate ? `<div class="launch-date">📅 ${formatDate(game.launchDate)}</div>` : '';
         
         // Construir ruta de imagen automáticamente basada en el ID
-        const imageUrl = `images/${game.id}.jpg`;
+        const imageUrl = `images/${game.id}.jpg?v=${Date.now()}`;
         const imageHtml = `<img src="${imageUrl}" alt="${game.title}" loading="lazy" onerror="this.parentElement.innerHTML='<div class=&quot;image-placeholder&quot;><span>📷</span><p>Añade imagen aquí</p></div>'">`;
 
         return `
@@ -172,7 +172,7 @@ function openGameModal(gameId) {
 
     // Rellenar imagen - construir ruta automáticamente
     const modalImage = document.getElementById('modalImage');
-    const imageUrl = `images/${game.id}.jpg`;
+    const imageUrl = `images/${game.id}.jpg?v=${Date.now()}`;
     modalImage.src = imageUrl;
     modalImage.onerror = function() {
         this.style.display = 'none';
